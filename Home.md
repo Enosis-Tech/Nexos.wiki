@@ -7,3 +7,5 @@ The system is supported by mobile platforms, computers and PCs.
 
 # Why the creation of Nexos?
 The project was created with the goal of making it possible for anyone with a low-end computar to have an operating system that it is consuming fewer resources.
+
+It also aims to teach people how to create an operating system.
